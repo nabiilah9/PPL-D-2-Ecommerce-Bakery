@@ -2,6 +2,7 @@ import { FormEventHandler } from 'react';
 import { LoaderCircle, Calendar, User, Phone, Home, MapPin, Globe, Building } from 'lucide-react';
 import { Head, useForm } from '@inertiajs/react';
 
+import BrandLogo from '@/components/brand-logo';
 import Input from '@/components/elements/input';
 import { Button } from '@/components/elements/button';
 import InputError from '@/components/elements/input-error';
@@ -46,12 +47,7 @@ export default function CompleteProfile() {
   return (
     <div className="min-h-screen bg-white p-4 flex flex-col">
       <div className="mt-4 flex justify-center md:justify-start">
-        {/* Logo image */}
-        <img 
-          src="RB-Store1.png" 
-          alt="RB Store Logo" 
-          className="rounded-lg w-25 h-auto mb-6"
-        />
+        <BrandLogo size="sm" className="mb-6" />
       </div>
       
       {/* Main content with border */}

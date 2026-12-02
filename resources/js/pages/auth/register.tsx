@@ -3,6 +3,7 @@ import { LoaderCircle, Eye, EyeOff } from 'lucide-react';
 import { Head, useForm, Link } from '@inertiajs/react'; // Tambahkan Link jika belum ada atau pastikan ada
 import { FcGoogle } from 'react-icons/fc'; // Import ikon Google
 
+import BrandLogo from '@/components/brand-logo';
 import Input from '@/components/elements/input';
 // Label sepertinya tidak digunakan di kode yang Anda berikan, tapi jika perlu, pastikan importnya ada
 // import Label from '@/components/elements/label';
@@ -39,11 +40,7 @@ export default function Register() {
   return (
     <div className="min-h-screen bg-white p-4 flex flex-col">
           <div className="mt-4 flex justify-center md:justify-start">
-                <img
-                    src="RB-Store1.png" // Pastikan path ini benar
-                    alt="RB Store Logo" // Alt text yang lebih deskriptif
-                    className="rounded-lg w-25 h-auto mb-6"
-                />
+                <BrandLogo size="sm" className="mb-6" />
               </div>
           <div className="flex-grow flex flex-col md:flex-row border border-gray-200 rounded-t-7xl overflow-hidden">
 

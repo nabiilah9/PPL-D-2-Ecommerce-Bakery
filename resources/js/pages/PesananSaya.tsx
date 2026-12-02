@@ -385,7 +385,7 @@ useEffect(() => {
                 <header className="bg-white border-b px-6 py-4 flex justify-between items-center">
 
                     <div className="text-3xl font-bold text-green-800">
-                        RB Store
+                        Seloyang Rasa Bakery
                     </div>
 
                     <div className="flex items-center gap-4">
@@ -832,7 +832,7 @@ useEffect(() => {
             <header className="bg-white border-b px-6 py-4 flex justify-between items-center">
 
                 <div className="text-3xl font-bold text-green-800">
-                    RB Store
+                    Seloyang Rasa Bakery
                 </div>
 
                 <div className="flex items-center gap-4">
@@ -1116,7 +1116,7 @@ useEffect(() => {
             <footer className="bg-gray-200 mt-10 py-10 px-6">
 
                 <div className="text-3xl font-bold text-green-800">
-                    RB Store
+                    Seloyang Rasa Bakery
                 </div>
 
                 <p className="text-sm text-gray-600 mt-3">

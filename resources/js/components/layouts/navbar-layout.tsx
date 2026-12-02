@@ -1,4 +1,4 @@
-import FigureCap from '../fragments/figcap';
+import BrandLogo from '../brand-logo';
 import NavbarTemplate from '../navbar-template';
 import { Link } from "@inertiajs/react";
 import { useEffect, useState } from 'react';
@@ -28,7 +28,7 @@ export default function NavbarLayout({ className = "", user: initialUser = null 
       aria-label="navigation"
       className={`flex flex-wrap items-center justify-between gap-4 ${className}`}
     >
-      <FigureCap src="RB-Store1.png" alt="Roni Bakery Store" className="w-48 lg:w-72" />
+      <BrandLogo size="md" />
 
       <div className="flex flex-1 flex-wrap items-center justify-end gap-4">
         <NavbarTemplate />

@@ -55,7 +55,7 @@ export default function Welcome() {
                 <p className="mt-2 text-sm text-neutral-600">
                     {storeLocation
                         ? `Pesanan dikirim dari ${storeLocation.name}, ${storeLocation.address}.`
-                        : 'Selamat berbelanja di Seloyang Rasa.'}
+                        : 'Selamat berbelanja di Seloyang Rasa Bakery.'}
                 </p>
 
                 <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">

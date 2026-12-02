@@ -19,7 +19,7 @@ class OrderTrackingTest extends TestCase
     private function store(): StoreLocation
     {
         return StoreLocation::create([
-            'name' => 'Seloyang Rasa - Telang',
+            'name' => 'Seloyang Rasa Bakery - Telang',
             'address' => 'Jl. Telang Indah Barat No. 12',
             'city' => 'Bangkalan',
             'province' => 'Jawa Timur',

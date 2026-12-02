@@ -40,7 +40,7 @@ export default function CustomerReview() {
               </div>
             </div>
             <p className="text-gray-600 leading-relaxed">
-              Sering bgt balik² ke RB Store buat REPURCHASE 😭🔥 soalnya kuenya tuh UDAH LAH enak bgtt 😩❤️‍🔥 
+              Sering bgt balik² ke Seloyang Rasa Bakery buat REPURCHASE 😭🔥 soalnya kuenya tuh UDAH LAH enak bgtt 😩❤️‍🔥 
               Favorit aku tuh yaa si klepon, kue lapis, ama kue sus 🥺💅 manisnya GAK NYIKSA, lembutnya BIKIN NANGIS 😭 
               dan yg paling penting—FRESHH BEUD!! 🤤✨ ketauan banget ini mah bukan kue kemaren sore, asli masih anget2 sayangg 🫶
             </p>
@@ -69,7 +69,7 @@ export default function CustomerReview() {
               </div>
             </div>
             <p className="text-gray-600 leading-relaxed">
-              Webnya RB Store tuh user-friendly parah, gak pake ribet harus login-login segala cuma buat pesen 😎👌 
+              Webnya Seloyang Rasa Bakery tuh user-friendly parah, gak pake ribet harus login-login segala cuma buat pesen 😎👌 
               langsung bisa pesen 😎👌 Pengiriman cepet, gratis ongkir pula 🛵💨 Bayar juga gampang, semua metode ada. 
               Tinggal klik, bayar, kue dateng. Gitu doang.
             </p>

@@ -4,6 +4,7 @@ import { Head, useForm, Link } from '@inertiajs/react'; // Tambahkan Link jika b
 import { useState } from 'react';
 import { FcGoogle } from 'react-icons/fc'; // Import ikon Google
 
+import BrandLogo from '@/components/brand-logo';
 import Input from '@/components/elements/input';
 import { Button } from '@/components/elements/button';
 import InputError from '@/components/elements/input-error';
@@ -48,11 +49,7 @@ export default function Login({ status, canResetPassword, errors: pageErrors }: 
   return (
     <div className="min-h-screen bg-white p-4 flex flex-col">
         <div className="mt-4 flex justify-center md:justify-start">
-            <img 
-                src="/RB-Store1.png" // Pastikan path ini benar dan gambar ada di public folder
-                alt="RB Store Logo" 
-                className="rounded-lg w-25 h-auto mb-6" //
-            />
+            <BrandLogo size="sm" className="mb-6" />
         </div>
         <div className="flex-grow flex flex-col md:flex-row border border-gray-200 rounded-t-7xl overflow-hidden">
             <div className="bg-white md:w-2/3 flex flex-col p-8 justify-center">

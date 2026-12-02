@@ -1,5 +1,5 @@
+import BrandLogo from '../brand-logo';
 import TextLink from '../elements/text-link';
-import FigureCap from '../fragments/figcap';
 import SocialIcons from '../fragments/sosmed';
 
 type FooterColumnProps = {
@@ -29,7 +29,7 @@ export default function FooterLayout({ className = '', ...props }: FooterLayoutP
         <section className="flex max-w-sm flex-col">
           {/* <FigureCap src="/svg/order-2.svg" alt="Order logo" />
           <FigureCap src="/img/googleApp.png" alt="Download on app stores" /> */}
-          <FigureCap src="/RB-Store1.png" alt="RB Store" />
+          <BrandLogo size="md" />
           <p className="mt-2">Company # 490039-445, Registered with House of companies.</p>
         </section>
 
@@ -97,7 +97,7 @@ export default function FooterLayout({ className = '', ...props }: FooterLayoutP
       </main>
 
       <aside className="flex w-full flex-wrap justify-between gap-4 bg-black px-20 py-5 text-white">
-        <p>Order.uk © 2024, All rights reserved.</p>
+        <p>Seloyang Rasa Bakery © 2024, All rights reserved.</p>
         <nav className="flex gap-4">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms</a>

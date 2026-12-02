@@ -30,7 +30,7 @@ function handleSearch(event: FormEvent<HTMLFormElement>) {
       <div className="absolute top-10 right-0 h-full w-[45%] rounded-tl-[45%] bg-[#51793E]" />
 
       <TrackingCard
-        title="RB Store"
+        title="Seloyang Rasa Bakery"
         time="now"
         messages={["order cepat dan mudah", "Pesanan langsung diproses"]}
         number={1}
@@ -38,7 +38,7 @@ function handleSearch(event: FormEvent<HTMLFormElement>) {
       />
 
       <TrackingCard
-        title="RB Store"
+        title="Seloyang Rasa Bakery"
         time="now"
         messages={[
           "menerima banyak jenis pembayaran ✅",
@@ -49,7 +49,7 @@ function handleSearch(event: FormEvent<HTMLFormElement>) {
       />
 
       <TrackingCard
-        title="RB Store"
+        title="Seloyang Rasa Bakery"
         time="now"
         messages={[
           "jasa kirim tanpa bayar ongkir!",

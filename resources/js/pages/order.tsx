@@ -37,7 +37,7 @@ export default function OrderPage() {
 
             <main className="mx-16 mt-8">
                 <h1 className="text-2xl font-bold text-neutral-900">
-                    Cara Pesan di Seloyang Rasa
+                    Cara Pesan di Seloyang Rasa Bakery
                 </h1>
                 <p className="mt-2 text-sm text-neutral-600">
                     Empat langkah dari memilih kue sampai paket tiba di rumah.

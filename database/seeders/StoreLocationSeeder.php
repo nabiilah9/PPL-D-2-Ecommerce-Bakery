@@ -8,7 +8,7 @@ use Illuminate\Database\Seeder;
 class StoreLocationSeeder extends Seeder {
     public function run(): void {
         StoreLocation::updateOrCreate(
-            ['name' => 'Seloyang Rasa - Telang'],
+            ['name' => 'Seloyang Rasa Bakery - Telang'],
             [
                 'address' => 'Jl. Telang Indah Barat No. 12, Telang',
                 'city' => 'Bangkalan',
