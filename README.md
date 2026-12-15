@@ -88,4 +88,4 @@ Pastikan perangkat Anda sudah terpasang:
 | 3 | 23-108 | Riefqi Dwi Kurniawan | `[UI/UX Designer]` |
 | 4 | 23-177 | Muhammad Hanif | `[QA/Tester, Dokumentasi & Branding]` |
 | 5 | 23-195 | Mohammad Ariel Rifqi Ahsan | `[Frontend Developer]` |
-| 6 | 23-195 | Muhammad Zulfri Choirul Anwar | `[Backend Developer]` |
+| 6 | 23-176 | Muhammad Zulfri Choirul Anwar | `[Backend Developer]` |
